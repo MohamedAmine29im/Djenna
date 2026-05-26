@@ -1,0 +1,6 @@
+{
+  "name": "حروف وأرقام",
+  "description": "لعبة تعليمية تفاعلية وممتعة للأطفال لتعلم الحروف والأرقام العربية بالنطق السليم وتتبع الكتابة وبالمسابقات لكسب النجوم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
